@@ -2575,7 +2575,7 @@ result := INT(value)
 ```ahk
 str numberAsString := "42"
 int intValue := INT(numberAsString)
-MsgBox, % "The integer value of " . STR(numberAsString) . " is " . STR(intValue)
+MsgBox, % "The integer value of " . numberAsString . " is " . STR(intValue)
 ```
 
 #### Explanation:
