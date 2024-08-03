@@ -48,7 +48,7 @@ int myNumber := 42
 str myString := "Hello, World!"
 bool isFlagSet := true
 
-int8 var1  := 128
+int8 var1  := 64
 int16 var2 := 32000
 int32 var3 := 2147483647
 int64 var4 := 1152921504606846976
